@@ -1,230 +1,230 @@
-#EXTM3U x-tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png"
-#EXTINF:-1 group-title="Qurani Kərim",001. Əl-Fatihə
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",001. Əl-Fatihə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/001.mp3
-#EXTINF:-1 group-title="Qurani Kərim",002. Əl-Bəqərə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",002. Əl-Bəqərə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/002.mp3
-#EXTINF:-1 group-title="Qurani Kərim",003. Ali-İmran
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",003. Ali-İmran
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/003.mp3
-#EXTINF:-1 group-title="Qurani Kərim",004. Ən-Nisa
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",004. Ən-Nisa
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/004.mp3
-#EXTINF:-1 group-title="Qurani Kərim",005. Əl-Maidə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",005. Əl-Maidə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/005.mp3
-#EXTINF:-1 group-title="Qurani Kərim",006. Əl-Ənam
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",006. Əl-Ənam
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/006.mp3
-#EXTINF:-1 group-title="Qurani Kərim",007. Əl-Əraf
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",007. Əl-Əraf
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/007.mp3
-#EXTINF:-1 group-title="Qurani Kərim",008. Əl-Ənfal
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",008. Əl-Ənfal
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/008.mp3
-#EXTINF:-1 group-title="Qurani Kərim",009. Ət-Tövbə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",009. Ət-Tövbə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/009.mp3
-#EXTINF:-1 group-title="Qurani Kərim",010. Yunus
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",010. Yunus
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/010.mp3
-#EXTINF:-1 group-title="Qurani Kərim",011. Hud
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",011. Hud
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/011.mp3
-#EXTINF:-1 group-title="Qurani Kərim",012. Yusuf
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",012. Yusuf
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/012.mp3
-#EXTINF:-1 group-title="Qurani Kərim",013. Ər-Rəd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",013. Ər-Rəd
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/013.mp3
-#EXTINF:-1 group-title="Qurani Kərim",014. İbrahim
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",014. İbrahim
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/014.mp3
-#EXTINF:-1 group-title="Qurani Kərim",015. Əl-Hicr
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",015. Əl-Hicr
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/015.mp3
-#EXTINF:-1 group-title="Qurani Kərim",016. Ən-Nəhl
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",016. Ən-Nəhl
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/016.mp3
-#EXTINF:-1 group-title="Qurani Kərim",017. Əl-İsra
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",017. Əl-İsra
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/017.mp3
-#EXTINF:-1 group-title="Qurani Kərim",018. Əl-Kəhf
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",018. Əl-Kəhf
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/018.mp3
-#EXTINF:-1 group-title="Qurani Kərim",019. Məryəm
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",019. Məryəm
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/019.mp3
-#EXTINF:-1 group-title="Qurani Kərim",020. Ta Ha
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",020. Ta Ha
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/020.mp3
-#EXTINF:-1 group-title="Qurani Kərim",021. Əl-Ənbiya
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",021. Əl-Ənbiya
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/021.mp3
-#EXTINF:-1 group-title="Qurani Kərim",022. Əl-Həcc
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",022. Əl-Həcc
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/022.mp3
-#EXTINF:-1 group-title="Qurani Kərim",023. Əl-Muminun
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",023. Əl-Muminun
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/023.mp3
-#EXTINF:-1 group-title="Qurani Kərim",024. Ən-Nur
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",024. Ən-Nur
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/024.mp3
-#EXTINF:-1 group-title="Qurani Kərim",025. Əl-Furqan
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",025. Əl-Furqan
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/025.mp3
-#EXTINF:-1 group-title="Qurani Kərim",026. Əş-Şüəra
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",026. Əş-Şüəra
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/026.mp3
-#EXTINF:-1 group-title="Qurani Kərim",027. Ən-Nəml
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",027. Ən-Nəml
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/027.mp3
-#EXTINF:-1 group-title="Qurani Kərim",028. Əl-Qəsəs
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",028. Əl-Qəsəs
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/028.mp3
-#EXTINF:-1 group-title="Qurani Kərim",029. Əl-Ənkəbut
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",029. Əl-Ənkəbut
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/029.mp3
-#EXTINF:-1 group-title="Qurani Kərim",030. Ər-Rum
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",030. Ər-Rum
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/030.mp3
-#EXTINF:-1 group-title="Qurani Kərim",031. Loğman
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",031. Loğman
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/031.mp3
-#EXTINF:-1 group-title="Qurani Kərim",032. Əs-Səcdə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",032. Əs-Səcdə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/032.mp3
-#EXTINF:-1 group-title="Qurani Kərim",033. Əl-Əhzab
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",033. Əl-Əhzab
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/033.mp3
-#EXTINF:-1 group-title="Qurani Kərim",034. Səba
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",034. Səba
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/034.mp3
-#EXTINF:-1 group-title="Qurani Kərim",035. Fatir
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",035. Fatir
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/035.mp3
-#EXTINF:-1 group-title="Qurani Kərim",036. Yasin
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",036. Yasin
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/036.mp3
-#EXTINF:-1 group-title="Qurani Kərim",037. Əs-Saffat
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",037. Əs-Saffat
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/037.mp3
-#EXTINF:-1 group-title="Qurani Kərim",038. Sad
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",038. Sad
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/038.mp3
-#EXTINF:-1 group-title="Qurani Kərim",039. Əz-Zumər
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",039. Əz-Zumər
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/039.mp3
-#EXTINF:-1 group-title="Qurani Kərim",040. Ğafir
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",040. Ğafir
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/040.mp3
-#EXTINF:-1 group-title="Qurani Kərim",041. Fussilət
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",041. Fussilət
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/041.mp3
-#EXTINF:-1 group-title="Qurani Kərim",042. Əş-Şura
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",042. Əş-Şura
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/042.mp3
-#EXTINF:-1 group-title="Qurani Kərim",043. Əz-Zuxruf
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",043. Əz-Zuxruf
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/043.mp3
-#EXTINF:-1 group-title="Qurani Kərim",044. Əd-Duxan
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",044. Əd-Duxan
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/044.mp3
-#EXTINF:-1 group-title="Qurani Kərim",045. Əl-Casiyə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",045. Əl-Casiyə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/045.mp3
-#EXTINF:-1 group-title="Qurani Kərim",046. Əl-Əhqaf
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",046. Əl-Əhqaf
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/046.mp3
-#EXTINF:-1 group-title="Qurani Kərim",047. Muhəmməd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",047. Muhəmməd
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/047.mp3
-#EXTINF:-1 group-title="Qurani Kərim",048. Əl-Fəth
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",048. Əl-Fəth
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/048.mp3
-#EXTINF:-1 group-title="Qurani Kərim",049. Əl-Hucurat
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",049. Əl-Hucurat
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/049.mp3
-#EXTINF:-1 group-title="Qurani Kərim",050. Qaf
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",050. Qaf
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/050.mp3
-#EXTINF:-1 group-title="Qurani Kərim",051. Əz-Zariyat
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",051. Əz-Zariyat
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/051.mp3
-#EXTINF:-1 group-title="Qurani Kərim",052. Ət-Tur
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",052. Ət-Tur
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/052.mp3
-#EXTINF:-1 group-title="Qurani Kərim",053. Ən-Nəcm
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",053. Ən-Nəcm
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/053.mp3
-#EXTINF:-1 group-title="Qurani Kərim",054. Əl-Qəmər
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",054. Əl-Qəmər
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/054.mp3
-#EXTINF:-1 group-title="Qurani Kərim",055. Ər-Rəhman
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",055. Ər-Rəhman
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/055.mp3
-#EXTINF:-1 group-title="Qurani Kərim",056. Əl-Vaqiə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",056. Əl-Vaqiə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/056.mp3
-#EXTINF:-1 group-title="Qurani Kərim",057. Əl-Hədid
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",057. Əl-Hədid
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/057.mp3
-#EXTINF:-1 group-title="Qurani Kərim",058. Əl-Mucadələ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",058. Əl-Mucadələ
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/058.mp3
-#EXTINF:-1 group-title="Qurani Kərim",059. Əl-Həşr
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",059. Əl-Həşr
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/059.mp3
-#EXTINF:-1 group-title="Qurani Kərim",060. Əl-Mumtəhinə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",060. Əl-Mumtəhinə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/060.mp3
-#EXTINF:-1 group-title="Qurani Kərim",061. Əs-Səff
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",061. Əs-Səff
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/061.mp3
-#EXTINF:-1 group-title="Qurani Kərim",062. Əl-Cumuə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",062. Əl-Cumuə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/062.mp3
-#EXTINF:-1 group-title="Qurani Kərim",063. Əl-Munafiqun
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",063. Əl-Munafiqun
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/063.mp3
-#EXTINF:-1 group-title="Qurani Kərim",064. Ət-Təğabun
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",064. Ət-Təğabun
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/064.mp3
-#EXTINF:-1 group-title="Qurani Kərim",065. Ət-Talaq
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",065. Ət-Talaq
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/065.mp3
-#EXTINF:-1 group-title="Qurani Kərim",066. Ət-Təhrim
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",066. Ət-Təhrim
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/066.mp3
-#EXTINF:-1 group-title="Qurani Kərim",067. Əl-Mulk
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",067. Əl-Mulk
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/067.mp3
-#EXTINF:-1 group-title="Qurani Kərim",068. Əl-Qələm
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",068. Əl-Qələm
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/068.mp3
-#EXTINF:-1 group-title="Qurani Kərim",069. Əl-Haqqə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",069. Əl-Haqqə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/069.mp3
-#EXTINF:-1 group-title="Qurani Kərim",070. Əl-Məaric
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",070. Əl-Məaric
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/070.mp3
-#EXTINF:-1 group-title="Qurani Kərim",071. Nuh
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",071. Nuh
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/071.mp3
-#EXTINF:-1 group-title="Qurani Kərim",072. Əl-Cinn
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",072. Əl-Cinn
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/072.mp3
-#EXTINF:-1 group-title="Qurani Kərim",073. Əl-Muzzəmmil
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",073. Əl-Muzzəmmil
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/073.mp3
-#EXTINF:-1 group-title="Qurani Kərim",074. Əl-Muddəssir
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",074. Əl-Muddəssir
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/074.mp3
-#EXTINF:-1 group-title="Qurani Kərim",075. Əl-Qiyamə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",075. Əl-Qiyamə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/075.mp3
-#EXTINF:-1 group-title="Qurani Kərim",076. Əl-İnsan
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",076. Əl-İnsan
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/076.mp3
-#EXTINF:-1 group-title="Qurani Kərim",077. Əl-Mursəlat
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",077. Əl-Mursəlat
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/077.mp3
-#EXTINF:-1 group-title="Qurani Kərim",078. Ən-Nəbə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",078. Ən-Nəbə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/078.mp3
 
-#EXTINF:-1 group-title="Qurani Kərim",079. Ən-Naziat
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",079. Ən-Naziat
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/079.mp3
-#EXTINF:-1 group-title="Qurani Kərim",080. Əbəsə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",080. Əbəsə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/080.mp3
-#EXTINF:-1 group-title="Qurani Kərim",081. Ət-Təkvir
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",081. Ət-Təkvir
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/081.mp3
-#EXTINF:-1 group-title="Qurani Kərim",082. Əl-İnfitar
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",082. Əl-İnfitar
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/082.mp3
-#EXTINF:-1 group-title="Qurani Kərim",083. Əl-Mutəffifin
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",083. Əl-Mutəffifin
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/083.mp3
-#EXTINF:-1 group-title="Qurani Kərim",084. Əl-İnşiqaq
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",084. Əl-İnşiqaq
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/084.mp3
-#EXTINF:-1 group-title="Qurani Kərim",085. Əl-Buruc
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",085. Əl-Buruc
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/085.mp3
-#EXTINF:-1 group-title="Qurani Kərim",086. Ət-Tariq
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",086. Ət-Tariq
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/086.mp3
-#EXTINF:-1 group-title="Qurani Kərim",087. Əl-Əla
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",087. Əl-Əla
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/087.mp3
-#EXTINF:-1 group-title="Qurani Kərim",088. Əl-Ğaşiyə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",088. Əl-Ğaşiyə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/088.mp3
-#EXTINF:-1 group-title="Qurani Kərim",089. Əl-Fəcr
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",089. Əl-Fəcr
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/089.mp3
-#EXTINF:-1 group-title="Qurani Kərim",090. Əl-Bələd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",090. Əl-Bələd
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/090.mp3
-#EXTINF:-1 group-title="Qurani Kərim",091. Əş-Şəms
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",091. Əş-Şəms
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/091.mp3
-#EXTINF:-1 group-title="Qurani Kərim",092. Əl-Leyl
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",092. Əl-Leyl
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/092.mp3
-#EXTINF:-1 group-title="Qurani Kərim",093. Əd-Duha
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",093. Əd-Duha
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/093.mp3
-#EXTINF:-1 group-title="Qurani Kərim",094. Əş-Şərh
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",094. Əş-Şərh
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/094.mp3
-#EXTINF:-1 group-title="Qurani Kərim",095. Ət-Tin
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",095. Ət-Tin
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/095.mp3
-#EXTINF:-1 group-title="Qurani Kərim",096. Əl-Ələq
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",096. Əl-Ələq
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/096.mp3
-#EXTINF:-1 group-title="Qurani Kərim",097. Əl-Qədr
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",097. Əl-Qədr
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/097.mp3
-#EXTINF:-1 group-title="Qurani Kərim",098. Əl-Bəyyinə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",098. Əl-Bəyyinə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/098.mp3
-#EXTINF:-1 group-title="Qurani Kərim",099. Əz-Zəlzələ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",099. Əz-Zəlzələ
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/099.mp3
-#EXTINF:-1 group-title="Qurani Kərim",100. Əl-Adiyat
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",100. Əl-Adiyat
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/100.mp3
-#EXTINF:-1 group-title="Qurani Kərim",101. Əl-Qariə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",101. Əl-Qariə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/101.mp3
-#EXTINF:-1 group-title="Qurani Kərim",102. Ət-Təkasur
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",102. Ət-Təkasur
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/102.mp3
-#EXTINF:-1 group-title="Qurani Kərim",103. Əl-Əsr
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",103. Əl-Əsr
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/103.mp3
-#EXTINF:-1 group-title="Qurani Kərim",104. Əl-Huməzə
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",104. Əl-Huməzə
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/104.mp3
-#EXTINF:-1 group-title="Qurani Kərim",105. Əl-Fil
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",105. Əl-Fil
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/105.mp3
-#EXTINF:-1 group-title="Qurani Kərim",106. Qureyş
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",106. Qureyş
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/106.mp3
-#EXTINF:-1 group-title="Qurani Kərim",107. Əl-Maun
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",107. Əl-Maun
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/107.mp3
-#EXTINF:-1 group-title="Qurani Kərim",108. Əl-Kövsər
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",108. Əl-Kövsər
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/108.mp3
-#EXTINF:-1 group-title="Qurani Kərim",109. Əl-Kafirun
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",109. Əl-Kafirun
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/109.mp3
-#EXTINF:-1 group-title="Qurani Kərim",110. Ən-Nəsr
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",110. Ən-Nəsr
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/110.mp3
-#EXTINF:-1 group-title="Qurani Kərim",111. Əl-Məsəd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",111. Əl-Məsəd
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/111.mp3
-#EXTINF:-1 group-title="Qurani Kərim",112. Əl-İxlas
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",112. Əl-İxlas
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/112.mp3
-#EXTINF:-1 group-title="Qurani Kərim",113. Əl-Fələq
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",113. Əl-Fələq
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/113.mp3
-#EXTINF:-1 group-title="Qurani Kərim",114. Ən-Nas
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/gulamoff042/quran-stream/main/logo.png" group-title="Qurani Kərim",114. Ən-Nas
 https://github.com/gulamoff042/quran-stream/releases/download/v1.0/114.mp3
